@@ -273,10 +273,19 @@ svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; 
   .app-shell { width: min(640px, calc(100% - 32px)); }
   .brand-tag, .topbar-line { display: none; }
   .topbar { justify-content: space-between; }
-  .game-layout { grid-template-columns: 1fr; gap: 24px; }
+  .game-layout { grid-template-columns: 1fr; gap: 20px; align-content: start; }
   .sudoku-board { width: 100%; }
   .page-footer { flex-direction: column; gap: 8px; }
   .footer-line { display: none; }
+  /* mobile: numbers right under the board, settings below */
+  .panel { gap: 14px; }
+  .number-pad { order: 1; }
+  .notes-button { order: 2; }
+  #check-board { order: 3; }
+  .game-message { order: 4; margin: 0; }
+  .panel-top { order: 5; margin-top: 10px; padding-top: 18px; border-top: 1px solid var(--line); }
+  .puzzle-label { order: 6; }
+  #new-game { order: 7; }
 }
 @media (max-width: 520px) {
   .brand-cube { width: 40px; height: 40px; }
